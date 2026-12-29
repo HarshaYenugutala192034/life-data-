@@ -1,0 +1,11 @@
+# Format: id|date|title|body
+1|2026-12-20|Morning Park Loop|Started the week with morning running around the lake. Energy was high after good sleep. Followed the running session with light stretching and warm hydration.
+2|2026-12-21|Calm Morning Reset|Practiced sunrise yoga on the balcony. Focused breathing and gentle yoga poses lowered my resting heart rate. Later spent two hours studying KMP string matching and suffix arrays.
+3|2026-12-22|Kitchen and Track Day|Evening interval running on the track felt fast and crisp. After running, enjoyed healthy cooking with fresh lentils and spinach. Cooking at home keeps nutrition steady.
+4|2026-12-23|Deep Focus Notes|Evening yoga helped clear mental fatigue after studying network flow algorithms. Dinic level graphs click nicely when visualized step by step. Sleep quality looks promising tonight.
+5|2026-12-24|Steady Habits|Meal prep cooking saved an hour today. Reviewed running pace trends alongside heart rate sensor readings. Consistent sleep and steady running seem to raise daily focus.
+6|2026-12-25|Hill Trail Breakthrough|Long trail running in cool morning air was exhilarating. Did mobility yoga right after trail running to avoid stiff calves. Heart rate stayed smooth on steep climbs.
+7|2026-12-26|Algorithm Marathon|Heavy studying day covering NP-completeness, 3-SAT reductions, and vertex cover 2-approximation. Took short yoga breaks between studying blocks to reset posture.
+8|2026-12-27|River Tempo and Pasta|Hit a personal best during tempo running along the river path. Celebrated with weekend cooking and homemade basil sauce. Consistent running and mindful yoga balance the week.
+9|2026-12-28|Strength and Primality|Power yoga challenged my balance and core. Spent the evening studying randomized quicksort, reservoir sampling, and Miller-Rabin primality testing for large prime numbers.
+10|2026-12-29|Year-End Reflection|Quick stir-fry cooking after reviewing all six LifeData modules. Notice how repeated phrases like steady running, morning yoga, and heart rate appear throughout my personal journal notes.

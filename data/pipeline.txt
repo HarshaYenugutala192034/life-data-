@@ -1,0 +1,20 @@
+# LifeData Analytics Pipeline Network (Module 4: Max-Flow / Min-Cut)
+# Nodes: 0=WearableSrc, 1=NoteParser, 2=SensorStream, 3=StringEngine, 4=DPEngine, 5=CacheBuffer, 6=DashboardSink
+NODES|7
+LABELS|WearableSrc,NoteParser,SensorStream,StringEngine,DPEngine,CacheBuffer,DashboardSink
+SOURCE|0
+SINK|6
+# EDGE|from|to|capacity|cost
+EDGE|0|1|16|2
+EDGE|0|2|13|3
+EDGE|1|2|4|1
+EDGE|2|1|4|1
+EDGE|1|3|12|2
+EDGE|2|4|14|4
+EDGE|3|2|9|1
+EDGE|3|5|20|3
+EDGE|4|3|7|2
+EDGE|4|5|4|1
+EDGE|5|6|18|2
+EDGE|3|6|5|6
+EDGE|4|6|8|5

@@ -1,0 +1,17 @@
+# Format: id|date|name|category|durationMin|calories|intensity|notes
+1|2026-12-20|Morning Running|Fitness|42|420|8|Outdoor park loop running felt strong and steady
+2|2026-12-21|Sunrise Yoga|Wellness|35|140|4|Deep breathing yoga and hamstring stretching session
+3|2026-12-21|DSA Studying|Learning|120|180|7|Practiced KMP string matching and dynamic programming tables
+4|2026-12-22|Healthy Cooking|Lifestyle|55|160|3|Prepared lentil soup vegetables and grilled paneer bowl
+5|2026-12-22|Interval Running|Fitness|30|360|9|Track running intervals with 2 min jog recovery
+6|2026-12-23|Evening Yoga|Wellness|45|165|5|Restorative yoga flow before sleep improved recovery
+7|2026-12-23|Graph Algorithms Studying|Learning|95|145|8|Reviewed Edmonds-Karp and Dinic max-flow network reductions
+8|2026-12-24|Meal Prep Cooking|Lifestyle|70|210|4|Batch cooking brown rice roasted veggies and protein oats
+9|2026-12-25|Long Trail Running|Fitness|65|640|8|Trail running through misty hills with steady heart rate
+10|2026-12-25|Mobility Yoga|Wellness|30|115|3|Post running yoga recovery for calves and lower back
+11|2026-12-26|Exam Revision Studying|Learning|150|220|9|Solved NP-completeness reductions and bitmask DP exercises
+12|2026-12-27|Weekend Cooking|Lifestyle|60|180|4|Made homemade pasta fresh basil sauce and salad
+13|2026-12-27|Tempo Running|Fitness|38|410|8|Negative split tempo running along the river path
+14|2026-12-28|Power Yoga|Wellness|50|240|6|Core strength yoga balance poses and breathwork
+15|2026-12-28|Parallel Algorithms Studying|Learning|110|165|7|Implemented Blelloch scan and Miller-Rabin primality test
+16|2026-12-29|Quick Stir-Fry Cooking|Lifestyle|25|110|3|Fast evening cooking with tofu broccoli and sesame
